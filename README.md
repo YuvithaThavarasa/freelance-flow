@@ -4,23 +4,6 @@ An all-in-one web app for freelancers to manage **clients, projects, quotations,
 
 Built with the **MERN** stack (MongoDB, Express, React, Node.js) and **Google Gemini** for AI.
 
-## Features
-
-| Module | What it does |
-|---|---|
-| Auth | Register / login (JWT, bcrypt), profile and business details, change password |
-| Dashboard | Revenue collected, outstanding & overdue invoices, active projects, 6-month revenue chart, upcoming deadlines |
-| Clients | CRUD, search, status (lead / active / inactive), per-client history |
-| Projects | Scope, deliverables, budget, deadline, milestone checklist with progress |
-| Quotations | Line items, discount, tax, statuses, **one-click convert to invoice** |
-| Invoices | Auto numbering, statuses, **automatic overdue detection**, print / save as PDF |
-| AI Assistant | Proposal generator, client email writer, project description, requirement summary, timeline & milestones, history |
-| Plans | Free (10 AI generations / month) and Premium (unlimited). Upgrade is a **demo switch** - no payment is taken |
-
-**AI workflow example:** type *"I need to develop an e-commerce website for a clothing business with product management, shopping cart and payment integration."* -> the AI returns a title, overview, scope of work, deliverables, estimated milestones and proposal text -> click **Create project from this** and the project, scope and dated milestones are created for you.
-
-
-
 ## Prerequisites
 
 - **Node.js 18+** (20 or 22 recommended) - check with `node -v`
