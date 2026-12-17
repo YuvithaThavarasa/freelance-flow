@@ -19,7 +19,7 @@ Built with the **MERN** stack (MongoDB, Express, React, Node.js) and **Google Ge
 
 **AI workflow example:** type *"I need to develop an e-commerce website for a clothing business with product management, shopping cart and payment integration."* -> the AI returns a title, overview, scope of work, deliverables, estimated milestones and proposal text -> click **Create project from this** and the project, scope and dated milestones are created for you.
 
-```
+
 
 ## Prerequisites
 
@@ -29,27 +29,26 @@ Built with the **MERN** stack (MongoDB, Express, React, Node.js) and **Google Ge
 
 ## Setup and run locally
 
-```bash
-# 1. Install everything
+1. Install everything
 cd FreelanceFlow-ai
 npm run install:all
 
-# 2. Configure the server
+2. Configure the server
 cp server/.env.example server/.env
 #    then edit server/.env:
 #      MONGODB_URI=...      (local: mongodb://127.0.0.1:27017/FreelanceFlow  or your Atlas string)
 #      JWT_SECRET=...       (long random string)
 #      GEMINI_API_KEY=...   (optional, enables real AI)
 
-# 3. (optional) load demo data:  demo@gmail.com / Demo@1234
+3. (optional) load demo data:  demo@gmail.com / Demo@1234
 npm run seed
 
-# 4. Run the API (terminal 1) -> http://localhost:5000
+4. Run the API (terminal 1) -> http://localhost:5000
 npm run dev:server
 
-# 5. Run the React app (terminal 2) -> http://localhost:5173
+5. Run the React app (terminal 2) -> http://localhost:5173
 npm run dev:client
-```
+
 
 Open http://localhost:5173. In development Vite proxies `/api` to the Express server, so no client config is needed.
 
