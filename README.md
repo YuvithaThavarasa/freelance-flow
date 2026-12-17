@@ -18,10 +18,10 @@ npm run install:all
 
 2. Configure the server
 cp server/.env.example server/.env
-#    then edit server/.env:
-#      MONGODB_URI=...      (local: mongodb://127.0.0.1:27017/FreelanceFlow  or your Atlas string)
-#      JWT_SECRET=...       (long random string)
-#      GEMINI_API_KEY=...   (optional, enables real AI)
+then edit server/.env:
+MONGODB_URI=...      (local: mongodb://127.0.0.1:27017/FreelanceFlow  or your Atlas string)
+JWT_SECRET=...       (long random string)
+GEMINI_API_KEY=...   (optional, enables real AI)
 
 3. (optional) load demo data:  demo@gmail.com / Demo@1234
 npm run seed
